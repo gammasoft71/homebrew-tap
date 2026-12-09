@@ -1,9 +1,9 @@
 # macOS Homebrew installation files for gammasoft projects
 
-## Formale
+## Formulae
 
-* [Formual/xtd.rb](Formual/xtd.rb) script to install xtd with [Homebrew](https://brew.sh/index_fr).
-* [Formual/xcmake.rb](Formual/xcmake.rb) script to install xtd with [Homebrew](https://brew.sh/index_fr).
+* [Formula/xtd.rb](Formula/xtd.rb) script to install xtd with [Homebrew](https://brew.sh/index_fr).
+* [Formula/xcmake.rb](Formula/xcmake.rb) script to install xtd with [Homebrew](https://brew.sh/index_fr).
 
 ## xtd
 
