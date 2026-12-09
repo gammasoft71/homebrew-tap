@@ -1,4 +1,6 @@
-# macOS Homebrew installation files for gammasoft projects
+# homebrew-tap
+
+ macOS Homebrew installation files for gammasoft projects
 
 ## Formulae
 
