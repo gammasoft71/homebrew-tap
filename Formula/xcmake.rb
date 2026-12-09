@@ -1,9 +1,9 @@
 class Xcmake < Formula
   desc "Add CMake syntax highlighting to Xcode projects"
-  homepage "https://github.com"
-  url "https://github.com"
+  homepage "https://gammasoft71.github.io"
+  url "https://github.com/gammasoft71/xcmake/releases/download/v1.0/xcmake"
   version "1.0.0"
-  sha256 "ff9f714e510f15f17757d3f38520180dec81c6888acabdbba9808cb3dac75dea"
+  sha256 "582ec3a33773e01b583c5e2b3f1f2f0a6a035b05b23eb77a6dbfa89b39dd7999"
   license "MIT"
   
   def install
